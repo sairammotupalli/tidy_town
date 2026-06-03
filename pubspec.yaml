@@ -80,6 +80,16 @@ flutter:
     - assets/images/maya_questioning.png
     - assets/images/maya_disappointed.png
     - assets/images/maya_intro.png
+    - assets/images/maya_and_cleaning_party.png
+    - assets/images/dirty_school.png
+    - assets/images/Cafetaria_dirty.png
+    - assets/images/playground_dirty.png
+    - assets/images/School_clean.png
+    - assets/images/School_maya_thumbs_up.png
+    - assets/images/School_maya_disappointed.png
+    - assets/images/school_cleaning_questions.png
+    - assets/images/cafetaria_cleaning_questions.png
+    - assets/images/playground_cleaning_questions.png
     - assets/images/House_cleaing_slide1.png
     - assets/images/House_cleaing_slide2.png
     - assets/images/House_cleaing_slide3.png

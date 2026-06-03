@@ -4,6 +4,7 @@ import 'package:tidy_town/screens/waste_sorting_games/town_waste_sorting_game.da
 import 'package:tidy_town/screens/waste_sorting_games/space_waste_sorting_game.dart';
 import 'package:tidy_town/screens/waste_sorting_games/beach_waste_sorting_game.dart';
 import 'package:tidy_town/screens/waste_sorting_games/house_waste_sorting_game.dart';
+import 'package:tidy_town/screens/waste_sorting_games/school_waste_sorting_game.dart';
 import 'package:tidy_town/services/translation_service.dart';
 
 class GameTheme {
@@ -79,6 +80,15 @@ class _WasteSortingGameSelectionState extends State<WasteSortingGameSelection> {
       thumbnailImage: 'assets/images/House_cleaning_thumbnail.png',
       primaryColor: Colors.deepOrange,
       secondaryColor: Colors.orange,
+    ),
+    GameTheme(
+      id: 'school',
+      name: 'School Cleanup with Maya',
+      description:
+          'Help Maya sort waste in the classroom, cafeteria, and playground!',
+      thumbnailImage: 'assets/images/maya_and_cleaning_party.png',
+      primaryColor: Colors.indigo,
+      secondaryColor: Colors.lightBlue,
     ),
   ];
 
@@ -180,6 +190,9 @@ class _WasteSortingGameSelectionState extends State<WasteSortingGameSelection> {
             break;
           case 'house':
             gameScreen = const HouseWasteSortingGame();
+            break;
+          case 'school':
+            gameScreen = const SchoolWasteSortingGame();
             break;
           default:
             gameScreen = const BeachWasteSortingGame();
@@ -290,6 +303,8 @@ class _WasteSortingGameSelectionState extends State<WasteSortingGameSelection> {
         return Icons.beach_access;
       case 'house':
         return Icons.home_work;
+      case 'school':
+        return Icons.school;
       default:
         return Icons.eco;
     }

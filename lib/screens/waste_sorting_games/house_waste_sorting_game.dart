@@ -285,16 +285,7 @@ class _HouseWasteSortingGameState extends State<HouseWasteSortingGame>
   }
 
   Future<void> _speakTapText(String text) async {
-    final wasSpanish = _translationService.isSpanish;
     await _speakText(text);
-    if (!mounted) {
-      return;
-    }
-    if (wasSpanish) {
-      setState(() {
-        _translationService.toggleLanguage();
-      });
-    }
   }
 
   void _prepareStage(int stageIndex) {
@@ -334,7 +325,6 @@ class _HouseWasteSortingGameState extends State<HouseWasteSortingGame>
   }
 
   void _handleAnswer(String selectedBin) {
-    final wasSpanish = _translationService.isSpanish;
     final currentItem = currentItems[currentItemIndex];
     final correctBin = currentItem['correctBin'];
 
@@ -369,9 +359,6 @@ class _HouseWasteSortingGameState extends State<HouseWasteSortingGame>
         showCelebration = false;
         showSad = false;
         currentItemIndex++;
-        if (wasSpanish) {
-          _translationService.toggleLanguage();
-        }
       });
 
       if (currentItemIndex >= currentItems.length) {
