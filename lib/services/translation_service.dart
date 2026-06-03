@@ -363,6 +363,58 @@ class TranslationService {
     "Home Cleanup with Bella": "Limpieza del Hogar con Bella",
     "Help Bella sort waste in the kitchen, bathroom, and living room!":
         "¡Ayuda a Bella a clasificar residuos en la cocina, el baño y la sala!",
+    "School Cleanup with Maya": "Limpieza Escolar con Maya",
+    "Help Maya sort waste in the classroom, cafeteria, and playground!":
+        "¡Ayuda a Maya a clasificar residuos en el salón, la cafetería y el patio!",
+
+    // === SCHOOL GAME ===
+    "Classroom Cleanup": "Limpieza del Salón",
+    "Cafeteria Cleanup": "Limpieza de la Cafetería",
+    "Playground Cleanup": "Limpieza del Patio",
+    "Classroom time! Drag each item into the right bin.":
+        "¡Hora del salón! Arrastra cada objeto al contenedor correcto.",
+    "Lunch is over! Sort each cafeteria item properly.":
+        "¡Terminó el almuerzo! Clasifica cada objeto de la cafetería correctamente.",
+    "Last stop! Sort the playground waste.":
+        "¡Última parada! Clasifica los residuos del patio.",
+    "Hi! I'm Maya! 👋\nOur school cleanup club is meeting today!\n\nWill you help me sort the waste we find around school?":
+        "¡Hola! Soy Maya 👋\n¡Hoy se reúne nuestro club de limpieza escolar!\n\n¿Me ayudas a clasificar los residuos que encontremos en la escuela?",
+    "Let's start in the classroom — that's where we learn and snack!":
+        "¡Empecemos en el salón — ¡ahí aprendemos y comemos!",
+    "Next, the cafeteria! Lunch leftovers need sorting too.":
+        "¡Siguiente, la cafetería! Los restos del almuerzo también hay que clasificarlos.",
+    "Last stop — the playground! Almost done!":
+        "Última parada — ¡el patio! ¡Ya casi terminamos!",
+    "Amazing! The whole school is clean!\nYou're a waste sorting superstar!":
+        "¡Increíble! ¡Toda la escuela está limpia!\n¡Eres una superestrella clasificando residuos!",
+    "Amazing! The whole school is clean! You're a waste sorting superstar!":
+        "¡Increíble! ¡Toda la escuela está limpia! ¡Eres una superestrella clasificando residuos!",
+    "🏫 School Cleaned!": "🏫 ¡Escuela Limpia!",
+    "Cardboard Lunch Tray": "Bandeja de Cartón del Almuerzo",
+    "An apple core from snack time can break down into compost.":
+        "Un corazón de manzana del refrigerio se puede convertir en composta.",
+    "A used paper napkin from art class can go to compost.":
+        "Una servilleta de papel usada del arte puede ir al compost.",
+    "An empty plastic water bottle from the classroom can be recycled.":
+        "Una botella de agua de plástico vacía del salón se puede reciclar.",
+    "Candy wrappers from the classroom go to landfill.":
+        "Las envolturas de dulces del salón van al vertedero.",
+    "A banana peel from lunch belongs in compost.":
+        "Una cáscara de plátano del almuerzo va al compost.",
+    "Fruit peels from the cafeteria can become compost.":
+        "Las cáscaras de fruta de la cafetería pueden convertirse en composta.",
+    "A clean cardboard tray can be recycled.":
+        "Una bandeja de cartón limpia se puede reciclar.",
+    "Plastic straws are too small to recycle and go to landfill.":
+        "Los popotes de plástico son muy pequeños para reciclar y van al vertedero.",
+    "Old newspaper from the playground can be recycled.":
+        "El periódico viejo del patio se puede reciclar.",
+    "An empty aluminum can can be recycled again and again.":
+        "Una lata de aluminio vacía se puede reciclar una y otra vez.",
+    "Broken glass on the playground should go to landfill for safety.":
+        "El vidrio roto del patio debe ir al vertedero por seguridad.",
+    "A torn plastic bag from the playground belongs in landfill.":
+        "Una bolsa de plástico rota del patio va al vertedero.",
 
     // === HOUSE GAME ===
     "Kitchen Cleanup": "Limpieza de la Cocina",

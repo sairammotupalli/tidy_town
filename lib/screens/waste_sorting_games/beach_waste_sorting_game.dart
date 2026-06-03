@@ -173,21 +173,10 @@ class _BeachWasteSortingGameState extends State<BeachWasteSortingGame>
   }
 
   Future<void> _speakTapText(String text) async {
-    final wasSpanish = _translationService.isSpanish;
     await _speakText(text);
-    if (!mounted) {
-      return;
-    }
-    if (wasSpanish) {
-      setState(() {
-        _translationService.toggleLanguage();
-        _initializeTts();
-      });
-    }
   }
 
   void _handleAnswer(String selectedBin) {
-    final wasSpanish = _translationService.isSpanish;
     final currentItem = beachItems[currentItemIndex];
     final correctBin = currentItem['correctBin'];
     
@@ -227,9 +216,6 @@ class _BeachWasteSortingGameState extends State<BeachWasteSortingGame>
         poppingMessage = null;
         sadMessage = null;
         currentItemIndex++;
-        if (wasSpanish) {
-          _translationService.toggleLanguage();
-        }
         
         if (currentItemIndex >= beachItems.length) {
           isGameComplete = true;
@@ -237,9 +223,6 @@ class _BeachWasteSortingGameState extends State<BeachWasteSortingGame>
         }
       });
 
-      if (wasSpanish) {
-        _initializeTts();
-      }
     });
   }
 
